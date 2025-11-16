@@ -1,0 +1,21 @@
+# Java
+*.class
+*.jar
+
+# Eclipse
+.settings/
+.classpath
+.project
+
+# Build folders
+/bin/
+/out/
+/target/
+
+# IDE files
+*.iml
+.vscode/
+.idea/
+
+# logs
+*.log
